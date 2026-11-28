@@ -166,10 +166,24 @@ def main() -> None:
     for col, (key, label) in zip(metric_cols, labels):
         col.metric(label, counts[key])
 
-    overview_tab, approvals_tab, research_tab, prospects_tab, activity_tab, connections_tab = st.tabs(
-        ["Overview", "Approvals", "Research & ICP", "Prospects & drafts", "Activity log", "Connections"]
+    page = st.sidebar.radio(
+        "MAIN MENU",
+        [
+            "Overview",
+            "Companies",
+            "Research & ICP",
+            "Outreach drafts",
+            "Approvals",
+            "Activity log",
+            "Connections",
+        ],
+        label_visibility="visible",
     )
-    with overview_tab:
+
+    st.divider()
+    st.subheader(page)
+
+    if page == "Overview":
         left, right = st.columns([1.4, 1])
         with left:
             st.subheader("Recent workflow runs")
@@ -181,34 +195,35 @@ def main() -> None:
         with right:
             st.subheader("Approval queue")
             st.metric("Pending review", counts["pending_approvals"])
-            st.markdown("Review requests under the **Approvals** tab. Decisions are audited and never execute the requested action by themselves.")
+            st.markdown("Review requests under the **Approvals** page. Decisions are audited and never execute the requested action by themselves.")
             st.info("Streamlit is the intended approval screen. Email is not an approval channel.")
         st.subheader("Recent prospects")
         display_frame(recent_companies(settings, 10))
 
-    with approvals_tab:
-        show_approvals(approvals, reviewer)
+    elif page == "Companies":
+        st.caption("Browse the organisations WellSpring has collected.")
+        display_frame(recent_companies(settings, 100))
 
-    with research_tab:
+    elif page == "Research & ICP":
         research_col, review_col = st.columns([1.2, 1])
         with research_col:
             st.subheader("Source-backed research")
-            display_frame(recent_research(settings), {
+            display_frame(recent_research(settings, 100), {
                 "source_url": st.column_config.LinkColumn("Source", display_text="Open source"),
             })
         with review_col:
             st.subheader("Human qualification decisions")
-            display_frame(recent_reviews(settings))
+            display_frame(recent_reviews(settings, 100))
             st.caption("No numerical qualification score or automated verdict is applied.")
 
-    with prospects_tab:
-        st.subheader("Company records")
-        display_frame(recent_companies(settings))
-        st.subheader("Outreach drafts")
-        st.caption("Draft-only. No send action exists on this screen.")
-        display_frame(recent_drafts(settings))
+    elif page == "Outreach drafts":
+        st.caption("Review generated messages. Drafts are not sent from this screen.")
+        display_frame(recent_drafts(settings, 100))
 
-    with activity_tab:
+    elif page == "Approvals":
+        show_approvals(approvals, reviewer)
+
+    elif page == "Activity log":
         st.subheader("Execution analytics · last 30 days")
         summary = execution_status_summary(settings)
         if summary:
@@ -236,11 +251,12 @@ def main() -> None:
         st.subheader("Execution history")
         display_frame(recent_executions(settings, 50))
 
-    with connections_tab:
+    elif page == "Connections":
         integration_readiness(settings)
         st.subheader("Database migrations")
         display_frame(migration_versions(settings))
         st.markdown("Status commands: `python -m app.integrations.google_sheets_status` and `python -m app.integrations.hubspot_status`.")
+
 
 
 # Streamlit executes this file as a script; run main after definitions.
