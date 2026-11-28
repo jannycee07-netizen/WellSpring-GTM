@@ -1,0 +1,632 @@
+WELLSPRING HEALTH & WELLNESS
+Business Plan, Ideal Customer Profile & Go-to-Market Strategy
+Document: Business Foundation and GTM Strategy
+Business: WellSpring Health & Wellness
+Business Model: B2B Corporate Healthcare Education and Workplace Wellness
+Initial Market: Nigeria
+Purpose: Define the business, its target customers, buying opportunities and customer acquisition strategy to guide the WellSpring GTM Intelligence & Automation Agent.
+
+1. BUSINESS OVERVIEW
+1.1 Company Description
+WellSpring Health & Wellness is a healthcare company specialising in educating corporate organisations about employee health through structured workplace health education and wellness programmes.
+
+The company focuses on helping organisations make employee health and wellbeing a more intentional part of their workplace activities.
+
+WellSpring operates in the B2B market, targeting companies and organisations that want to educate, engage and support their employees through corporate health and wellness initiatives.
+
+Its commercial objective is to establish relationships with organisations that can engage WellSpring to deliver relevant employee health education and wellness programmes.
+
+1.2 Business Purpose
+To help corporate organisations improve employee awareness of health and wellbeing through structured workplace health education and wellness programmes.
+
+1.3 Business Model
+WellSpring operates as a business-to-business (B2B) healthcare and wellness service provider.
+
+Its target customers are organisations that may require external support to plan, organise or deliver employee health education and wellness initiatives.
+
+The GTM operation will identify these organisations, research their needs, discover relevant business opportunities, identify decision-makers and develop qualified corporate sales opportunities.
+
+2. PRODUCTS AND SERVICES
+2.1 Core Offering
+Corporate health education and workplace wellness programmes.
+
+2.2 Service Categories
+The following are proposed service categories to structure the business offering. They must be checked against WellSpring’s actual service catalogue before being treated as confirmed deliverables.
+
+Employee health education programmes.
+Workplace health-awareness initiatives.
+Corporate health workshops and educational sessions.
+Employee wellness engagement programmes.
+Health-focused corporate events and activities.
+Preventive health education.
+Workplace wellness campaigns.
+2.3 Value Proposition
+WellSpring provides corporate organisations with an opportunity to make employee health education and wellness engagement part of their workplace programmes.
+
+Potential business value includes:
+
+Giving employees access to relevant health education.
+Supporting workplace health-awareness initiatives.
+Providing structured wellness activities for employees.
+Helping HR and employee-experience teams organise health-focused programmes.
+Supporting organisations that want to strengthen employee wellbeing initiatives.
+WellSpring must not promise specific clinical outcomes, medical treatment or measurable reductions in healthcare costs unless these are supported by its actual services and evidence.
+
+3. THE PROBLEM WELLSPRING SOLVES
+Corporate organisations have responsibilities and operational priorities that extend beyond employees’ day-to-day job functions.
+
+Employee health education and wellness initiatives may receive attention through HR, People Operations, Administration, Employee Experience and workplace health and safety teams.
+
+However, organisations may lack the internal resources, specialised knowledge or external support required to organise structured health education and wellness programmes.
+
+WellSpring aims to address this opportunity by providing corporate health education and workplace wellness services.
+
+Business problems to investigate
+Organisations that do not have structured employee health education programmes.
+Companies planning employee wellness activities but requiring external support.
+HR teams organising employee engagement initiatives and looking for relevant health-focused programmes.
+Organisations planning health-awareness events or workshops.
+Businesses reviewing employee welfare and workplace wellbeing initiatives.
+These are potential customer problems to investigate, not assumptions about every organisation.
+
+4. IDEAL CUSTOMER PROFILE (ICP)
+4.1 Primary ICP
+WellSpring’s initial ICP consists of Nigerian corporate organisations with approximately 50–500 employees.
+
+These organisations should have an identifiable workforce and a business structure where employee health, workplace engagement, staff welfare or wellness initiatives can be relevant.
+
+The strongest prospects are organisations showing evidence of interest or investment in employee welfare, workplace health education, employee engagement or corporate wellness activities.
+
+4.2 Target Company Characteristics
+Attribute
+
+Initial targeting criteria
+
+Geography
+
+Nigeria
+
+Employee size
+
+50–500 employees
+
+Business type
+
+Established corporate organisations
+
+Market
+
+B2B
+
+Workforce
+
+An identifiable employee base
+
+Organisational structure
+
+HR, Administration, Operations or relevant management functions
+
+Opportunity
+
+Evidence of employee health, welfare, engagement or wellness activity
+
+Employee count may be estimated from credible public information. The system must record the source and confidence level rather than presenting estimates as verified facts.
+
+4.3 Priority Industries
+The initial target industries are:
+
+1. Technology
+
+Technology companies.
+Software and IT services businesses.
+Digital businesses with established teams.
+2. Finance
+
+Financial services companies.
+Fintech businesses.
+Insurance and related financial organisations.
+3. Manufacturing
+
+Manufacturing companies.
+Industrial businesses.
+Organisations with operational and office-based employees.
+4. Professional Services
+
+Consulting firms.
+Business services companies.
+Professional and corporate service providers.
+These industries form the initial targeting focus. Industry priority should be adjusted as actual prospecting and conversion data becomes available.
+
+4.4 ICP Exclusions and Caution
+Do not automatically qualify a company simply because it:
+
+Operates in a target industry.
+Has 50–500 employees.
+Has an HR department.
+Organises occasional corporate events.
+Publishes general company announcements.
+The company must be assessed against the documented qualification criteria and available evidence.
+
+5. BUYER PERSONAS AND DECISION-MAKERS
+The GTM system must identify the people involved in arranging, influencing, evaluating and approving corporate wellness purchases.
+
+It must not assume that every HR employee has purchasing authority.
+
+5.1 Primary Buyer and Influencer Groups
+HR and Human Resources
+Potential roles:
+
+HR Manager.
+Head of Human Resources.
+HR Director.
+HR Business Partner.
+Potential responsibilities:
+
+Employee welfare.
+Staff engagement.
+Employee programmes.
+Workplace policies.
+Employee development and wellbeing initiatives.
+People Operations and Employee Experience
+Potential roles:
+
+Head of People Operations.
+People Operations Manager.
+Employee Experience Manager.
+Employee Engagement Manager.
+Potential responsibilities:
+
+Employee experience.
+Staff engagement programmes.
+Workplace culture.
+Employee wellbeing initiatives.
+Administration and Corporate Services
+Potential roles:
+
+Administration Manager.
+Head of Administration.
+Corporate Services Manager.
+Facilities Manager.
+Potential responsibilities:
+
+Organising corporate activities.
+Coordinating vendors.
+Managing workplace programmes.
+Supporting internal events.
+Health, Safety and Environment
+Potential roles:
+
+HSE Manager.
+Occupational Health and Safety Manager.
+Workplace Health and Safety Lead.
+Potential responsibilities:
+
+Workplace health and safety.
+Employee health-awareness activities.
+Health-related workplace initiatives.
+5.2 Budget Approvers and Senior Decision-Makers
+Potential roles:
+
+Chief Executive Officer.
+Managing Director.
+Chief Operating Officer.
+Finance Director.
+Procurement Manager.
+Business Owner.
+These individuals may approve budgets, authorise vendors or influence the final purchasing decision.
+
+5.3 Buyer Identification Requirements
+For each prospect, the system should attempt to establish:
+
+Who is responsible for employee wellness or health initiatives?
+Who organises employee programmes and corporate activities?
+Who evaluates external service providers?
+Who controls or approves the relevant budget?
+Who has final purchasing authority?
+Record each person’s role in the buying process as:
+
+Programme owner.
+Internal organiser.
+Influencer.
+Evaluator.
+Budget approver.
+Procurement contact.
+Final decision-maker.
+Unknown / requires verification.
+Never assume a person’s authority solely from their job title.
+
+6. BUYING SIGNALS AND OPPORTUNITY INTELLIGENCE
+Buying signals are observable activities that may indicate an organisation has a relevant business need, upcoming programme or potential reason to engage WellSpring.
+
+A signal is not proof that a company is ready to purchase.
+
+The GTM system must identify the activity, preserve its evidence and explain why it could create an opportunity for WellSpring.
+
+6.1 High-Relevance Signals
+A. Employee Health and Wellness Activities
+Examples:
+
+A company announces an employee wellness programme.
+An organisation conducts a health-awareness campaign.
+A company organises workplace health education.
+An organisation announces employee fitness or wellbeing activities.
+A business introduces a new employee health initiative.
+Why it matters:
+
+The organisation has demonstrated interest in employee health or wellness and may require additional programmes, partnerships or specialist support.
+
+B. Employee Welfare and Benefits
+Examples:
+
+Public announcements about improved employee benefits.
+Introduction or expansion of employee welfare initiatives.
+Changes to employee health benefits.
+Announcements about workplace wellbeing investment.
+Why it matters:
+
+These activities may indicate that employee welfare is receiving organisational attention.
+
+C. Corporate Events and Staff Engagement
+Examples:
+
+Annual staff celebrations.
+End-of-year parties.
+Employee appreciation events.
+Staff retreats.
+Corporate wellness days.
+Internal engagement programmes.
+Staff development events.
+Why it matters:
+
+An organisation already allocating attention and resources to employee activities may be open to incorporating health education or wellness programmes.
+
+However, an ordinary celebration alone is a weaker signal than an event explicitly including health or wellbeing.
+
+D. Webinars, Workshops and Educational Events
+Examples:
+
+Employee webinars.
+Internal workshops.
+Workplace education programmes.
+Employee development sessions.
+Health-related awareness events.
+Why it matters:
+
+The organisation may already have a process for hosting educational sessions and engaging employees.
+
+The system should investigate whether a health education topic or wellness programme would be relevant.
+
+E. Workforce Expansion and Hiring
+Examples:
+
+Significant recruitment activity.
+New office openings.
+Expansion into additional locations.
+Announced workforce growth.
+New HR or employee-experience leadership appointments.
+Why it matters:
+
+Workforce changes can create new employee engagement and welfare requirements.
+
+Hiring activity alone must not be treated as proof of wellness purchasing intent.
+
+6.2 Medium-Relevance Signals
+Examples:
+
+Companies announcing new corporate initiatives.
+Organisations planning annual activities.
+Businesses preparing new employee engagement programmes.
+New HR leadership appointments.
+Public announcements of organisational growth.
+Companies introducing internal culture initiatives.
+These signals require further research to establish whether there is a meaningful employee health or wellness opportunity.
+
+6.3 Contextual Signals Requiring Further Investigation
+Examples:
+
+Product or service launches.
+Major company announcements.
+New market expansion.
+Large corporate campaigns.
+New business partnerships.
+These events may create opportunities for corporate engagement, but they do not automatically indicate demand for employee health education.
+
+The system must investigate the connection to workforce activities before assigning meaningful buying intent.
+
+6.4 Signal Evidence Requirements
+Every detected signal must contain:
+
+Company name.
+Signal category.
+Description of the activity.
+Source URL.
+Source publication date, where available.
+Date discovered.
+Supporting excerpt or evidence.
+Relevance to WellSpring.
+Confidence level.
+Recommended next action.
+Signals must be classified as:
+
+Strong evidence.
+Moderate evidence.
+Weak evidence.
+Unverified.
+Outdated.
+Do not fabricate evidence, dates or buying intent.
+
+7. COMPANY RESEARCH AND LEAD DISCOVERY STRATEGY
+The objective is to identify companies that fit WellSpring’s ICP and discover evidence of potential corporate wellness opportunities.
+
+7.1 Initial Research Sources
+The WellSpring research system should focus on:
+
+Google Search.
+Public company websites.
+Public business directories.
+Public corporate announcements.
+Accessible public event and business information.
+Python Requests and BeautifulSoup will support permitted website collection and extraction.
+
+Google Search is a discovery channel, not an assumption that an unrestricted or free official search API exists.
+
+The system must use permitted collection methods, respect website terms and access restrictions, and avoid unauthorised scraping.
+
+LinkedIn, Facebook and Instagram are not part of the approved WellSpring research stack.
+
+7.2 Company Discovery
+The Prospecting Agent should identify organisations based on:
+
+Location.
+Industry.
+Estimated employee size.
+Company type.
+Relevant public activity.
+ICP fit.
+7.3 Decision-Maker Discovery
+After identifying a company, the system should investigate publicly available business information to identify relevant decision-makers and influencers.
+
+It should prioritise roles connected to:
+
+HR.
+People Operations.
+Employee Experience.
+Administration.
+Corporate Services.
+HSE.
+Senior management.
+Procurement and Finance.
+Contact details must be collected only where legitimately and publicly available through approved sources.
+
+7.4 Research Record
+Each company record should preserve:
+
+Company name.
+Website.
+Industry.
+Location.
+Employee-size estimate.
+Company description.
+Research source.
+Research timestamp.
+Relevant activities.
+Detected buying signals.
+Identified decision-makers.
+Research confidence.
+Missing information.
+8. PROSPECT QUALIFICATION FRAMEWORK
+A company should not become a qualified prospect simply because it appears in a search result.
+
+Qualification should consider multiple factors.
+
+8.1 Qualification Dimensions
+Geographic fit: Is the company operating in Nigeria or within an approved target market?
+Industry fit: Does it operate in one of the initial target industries?
+Company size: Does it fit the 50–500 employee range?
+Organisational fit: Does it have an identifiable workforce and relevant organisational structure?
+Wellness relevance: Is there evidence of employee health, welfare or engagement activity?
+Buying signals: Has the organisation demonstrated relevant activity?
+Decision-maker accessibility: Can relevant business stakeholders be identified?
+Opportunity timing: Is there a current or upcoming reason to initiate a conversation?
+8.2 Qualification Outcomes
+Qualified.
+Needs Review.
+Insufficient Information.
+Disqualified.
+Each result must include an explanation and supporting evidence.
+
+8.3 Scoring
+The system should eventually implement a configurable scoring model.
+
+However, numerical weights must be agreed upon before being implemented.
+
+Do not invent scoring weights or allow an AI model to silently change the qualification rules.
+
+9. WELLSPRING’S CUSTOMER ACQUISITION STRATEGY
+The GTM operation exists to acquire corporate customers for WellSpring’s own healthcare and wellness services.
+
+It is not intended to sell GTM implementation services to other companies.
+
+9.1 Acquisition Process
+Identify companies within the ICP.
+Research their business and workforce.
+Identify relevant employee health and wellness activities.
+Detect and document buying signals.
+Identify relevant decision-makers and influencers.
+Enrich and validate company and contact records.
+Qualify and prioritise prospects.
+Generate personalised outreach drafts.
+Review and approve outreach.
+Record follow-up activities.
+Manage opportunities through the CRM.
+Track commercial results and improve the acquisition process.
+9.2 Outreach Positioning
+Outreach should introduce WellSpring as a corporate health education and workplace wellness provider.
+
+Messages should be relevant to the organisation’s actual activities and the recipient’s responsibilities.
+
+Personalisation should be based on verified evidence.
+
+The system must not:
+
+Pretend that WellSpring has an existing relationship with a prospect.
+Invent a company’s health challenges.
+Claim that a company has requested a wellness programme when it has not.
+Make unsupported health or financial promises.
+Send external messages without the required human approval.
+10. BUSINESS SUCCESS MEASURES
+The GTM operation should measure both activity and commercial outcomes.
+
+Prospecting metrics
+Companies discovered.
+ICP-fit companies.
+Companies researched.
+Decision-makers identified.
+Verified business contacts.
+Intelligence metrics
+Buying signals detected.
+Strong and moderate signals.
+Prospects requiring review.
+Qualified prospect rate.
+Research completeness.
+Sales metrics
+Outreach drafts generated.
+Outreach messages approved.
+Prospects contacted.
+Responses received.
+Meetings booked.
+Opportunities created.
+Proposals submitted.
+Customers acquired.
+Commercial metrics
+Conversion rate.
+Customer acquisition cost, when sufficient cost data exists.
+Revenue generated.
+Pipeline value.
+Average sales cycle.
+Revenue by industry and segment.
+The application must calculate these metrics from actual records rather than displaying fabricated figures.
+
+11. BUSINESS RULES FOR THE GTM AGENT
+The WellSpring GTM Intelligence & Automation Agent must follow these rules:
+
+WellSpring sells corporate health education and workplace wellness programmes.
+The target customer is a corporate organisation, not an individual consumer.
+Initial targeting focuses on Nigerian companies with approximately 50–500 employees.
+Initial priority industries are technology, finance, manufacturing and professional services.
+Company discovery must be based on the documented ICP.
+Buying signals must have supporting evidence.
+Employee events and general company announcements must not automatically be classified as strong purchase intent.
+The system must distinguish programme organisers, influencers and budget approvers.
+Contact information must be verified or clearly labelled unverified.
+AI-generated information must not be presented as verified company information.
+Qualification decisions must be transparent.
+Outreach must be personalised using reliable company evidence.
+Human approval is required before external outreach.
+CRM synchronisation must follow approved business rules.
+All prospecting and research activity must be recorded in MySQL.
+The system must not use unapproved research sources or paid data providers.
+Missing business information must be flagged for owner review.
+12. BUSINESS INFORMATION REQUIRING OWNER CONFIRMATION
+The following items must be completed using WellSpring’s actual business information before the corresponding application logic is finalised.
+
+Item
+
+Status
+
+Company identity and core business
+
+Defined
+
+B2B corporate market
+
+Defined
+
+Initial target geography
+
+Nigeria
+
+Initial employee-size range
+
+50–500
+
+Initial priority industries
+
+Defined
+
+Core service category
+
+Corporate health education and workplace wellness
+
+Detailed service catalogue
+
+Requires confirmation
+
+Actual programme formats and delivery
+
+Requires confirmation
+
+Pricing and packages
+
+Requires confirmation
+
+Existing customer references and case studies
+
+Requires confirmation
+
+Geographic service coverage
+
+Requires confirmation
+
+Delivery capacity and staffing
+
+Requires confirmation
+
+Approved outreach messaging
+
+Requires confirmation
+
+Qualification scoring weights
+
+Requires approval
+
+Commercial targets
+
+Requires confirmation
+
+Codex must not invent these missing details.
+
+13. HOW THIS DOCUMENT GUIDES THE WELLSPRING SOFTWARE
+This business plan is the business-level source of truth for the GTM application.
+
+The software must translate the documented business requirements into working functionality.
+
+The agents should operate as follows:
+
+Company Research Agent: Understands and researches target organisations.
+Reach and Lead Finder / Prospecting Agent: Discovers suitable companies and relevant publicly identifiable business contacts.
+Enrichment Agent: Validates and completes company and contact records.
+Buying Signal Intelligence: Detects relevant corporate activities and evidence.
+Qualification Agent: Applies the documented ICP.
+Scoring Agent: Prioritises prospects using approved rules.
+Segmentation Agent: Groups prospects according to business requirements.
+Outreach Agent: Creates personalised corporate wellness outreach drafts.
+Approval System: Requires human review before external communication.
+CRM Integration: Records approved prospects and sales activity.
+Analytics: Measures prospecting performance and actual commercial results.
+All agents must share the central MySQL data architecture and communicate through documented application services.
+
+The Streamlit command centre should eventually provide one central place to initiate, monitor and manage these GTM activities.
+
+14. FINAL BUSINESS OBJECTIVE
+WellSpring Health & Wellness aims to build a repeatable corporate customer acquisition operation that identifies organisations with relevant employee health and wellness opportunities, connects with the right decision-makers and converts qualified prospects into corporate customers.
+
+The WellSpring GTM Intelligence & Automation Agent will provide the research, prospecting, enrichment, qualification, outreach, CRM management and analytics infrastructure required to support that objective.
+
+The central question guiding every GTM activity is:
+
+Which organisations are most likely to need WellSpring’s corporate health education and workplace wellness programmes, what evidence supports that opportunity, and who are the right people to engage?
+
+
+
+

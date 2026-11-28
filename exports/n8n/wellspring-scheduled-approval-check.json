@@ -1,0 +1,49 @@
+{
+  "name": "WellSpring - Scheduled Pending Approval Check (Read Only)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      },
+      "id": "ca673060-72f9-40a0-92d4-711df5d3196b",
+      "name": "Every 15 Minutes",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT id, action_type, target_type, target_id, summary, requested_by, requested_at, expires_at\nFROM wellspring_gtm.approval_requests\nWHERE status = 'pending'\n  AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP(6))\nORDER BY requested_at ASC, id ASC\nLIMIT 100;",
+        "options": {}
+      },
+      "id": "294f7349-43a2-4329-a677-990c6dff3f10",
+      "name": "Read Pending Approval Queue",
+      "type": "n8n-nodes-base.mySql",
+      "typeVersion": 2.5,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Every 15 Minutes": {
+      "main": [[{"node": "Read Pending Approval Queue", "type": "main", "index": 0}]]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Africa/Lagos"
+  },
+  "versionId": "30e76f3e-9fa7-4a9d-8614-2f45ce611e38",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

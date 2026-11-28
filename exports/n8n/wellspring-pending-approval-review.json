@@ -1,0 +1,39 @@
+{
+  "name": "WellSpring - Review Pending Approvals (Read Only)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "4fbfa7ac-c1b9-4a0b-b45b-52fe80acec84",
+      "name": "Run Manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT id, action_type, target_type, target_id, summary, requested_by, requested_at, expires_at\nFROM wellspring_gtm.approval_requests\nWHERE status = 'pending'\n  AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP(6))\nORDER BY requested_at ASC, id ASC\nLIMIT 100;",
+        "options": {}
+      },
+      "id": "6fb45d6c-3f11-47f9-b3c3-dbf335de190e",
+      "name": "Read Pending Approval Queue",
+      "type": "n8n-nodes-base.mySql",
+      "typeVersion": 2.5,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Run Manually": {
+      "main": [[{"node": "Read Pending Approval Queue", "type": "main", "index": 0}]]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "e4d2ca90-85a8-44dc-aa3c-56ce8c28d09b",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

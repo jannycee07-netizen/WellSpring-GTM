@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+*.egg-info/
+dist/
+build/
+.packages/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets/
+.pip-tmp/
+app/database/local-bootstrap.sql
+
+# Local data and logs
+*.log
+data/local/
+exports/*
+!exports/.gitkeep
+!exports/n8n/
+!exports/n8n/*.json
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
