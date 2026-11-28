@@ -146,7 +146,12 @@ def main() -> None:
         st.caption(f"Connected to the dedicated `{settings.mysql_database}` schema · last loaded {datetime.now().astimezone():%H:%M:%S %Z}")
     except Exception as error:
         st.error("The dashboard could not read the WellSpring project database.")
-        st.code(f"{type(error).__name__}: check MYSQL_HOST, MYSQL_USER, and MYSQL_PASSWORD in the project's local .env file.")
+        # Show the real connection error without exposing configured credentials.
+        safe_message = str(error)
+        for secret_value in (settings.mysql_password, settings.mysql_user):
+            if secret_value:
+                safe_message = safe_message.replace(secret_value, "[REDACTED]")
+        st.code(f"{type(error).__name__}: {safe_message}")
         st.stop()
 
     metric_cols = st.columns(6)
