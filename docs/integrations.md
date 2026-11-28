@@ -1,9 +1,9 @@
 # Integrations
 
-**Status:** MySQL is connected and verified for Stage 3. The local Ollama client passed offline tests and a live chat test with `qwen3:0.6b`. The HubSpot connector is connected in Codex; Companies and Contacts have available read/write access, but the portal onboarding is incomplete. Stages 9 and 10 have local adapters; Google OAuth and the project HubSpot service key are not configured, so neither project API adapter is live-connected.
+**Status:** TiDB Cloud is connected and verified through its MySQL-compatible protocol for Stage 3. The local Ollama client passed offline tests and a live chat test with `qwen3:0.6b`. The separate ChatGPT HubSpot connector is available, but this does not authenticate the WellSpring application. Stages 9 and 10 have application adapters; Google OAuth and the WellSpring HubSpot service key are not verified, so neither project API adapter is confirmed live-connected.
 | Integration | Intended purpose | Stage | Connection/health status |
 |---|---|---:|---|
-| MySQL | Persistent application data and event history | 3 | Connected and verified; scoped to `wellspring_gtm` |
+| TiDB Cloud (MySQL protocol) | Persistent application data and event history | 3 | Connected and verified; scoped to `wellspring_gtm` |
 | Ollama | Local model assistance | 4 | Server reachable; client mock-tested; live chat passed with `qwen3:0.6b` |
 | Google Sheets | Sourced prospect import and explicitly approved export | 9 | Adapter implemented; account not configured or health-checked |
 | HubSpot | Approved company-only sync with domain duplicate checks | 10 | Project adapter implemented; Codex connector available; onboarding incomplete; project key not configured |
@@ -36,10 +36,10 @@ HubSpot's current guidance recommends scoped Service Keys for new in-account sys
 
 This audit distinguishes ChatGPT account connectors from credentials used by the WellSpring application. A connector being available inside ChatGPT does not connect the Python application.
 
-- **Google Sheets:** the WellSpring adapter and read-only health-check command exist. The repository documentation still records the OAuth client, token, spreadsheet ID, and range as unconfigured. The Google Drive connector (which provides Sheets access inside ChatGPT) is unavailable in this ChatGPT workspace because it is disabled by an administrator. No live Sheets API check has been completed.
+- **Google Sheets:** the WellSpring adapter and read-only health-check command exist. The repository does not contain the OAuth client, token, spreadsheet ID, or range; live access remains unverified. The Google Drive connector (which provides Sheets access inside ChatGPT) is unavailable in this ChatGPT workspace because it is disabled by an administrator. No live Sheets API check has been completed.
 - **HubSpot:** the separate ChatGPT HubSpot connector can read and write COMPANY, CONTACT, and DEAL object types, but the connected portal reports that onboarding is incomplete. The WellSpring application's own `HUBSPOT_ACCESS_TOKEN` remains unverified and its API health check has not been run.
 - **Email:** Gmail is connected to ChatGPT and its account profile can be read. This does not configure WellSpring SMTP. The application email-notification settings are disabled by default; no SMTP connection or delivery test has been verified.
 - **n8n:** the repository contains two inactive workflow exports. No connected n8n instance, imported workflow, credential, or execution has been verified.
-- **TiDB and Ollama:** prior project checks record the database connection and Ollama live chat test as successful. This audit did not repeat those tests.
+- **TiDB Cloud and Ollama:** prior project checks record the TiDB connection and Ollama live chat test as successful. This audit did not repeat those tests. The application retains `MYSQL_*` setting names and `mysql-connector-python` because TiDB speaks the MySQL protocol; this does not mean the project should be pointed back to a separate MySQL server.
 
-The private Streamlit deployment secrets and the user's local `.env`/OAuth token files are not accessible through the GitHub repository connection. Therefore no claim is made that credentials are present there. Complete each provider's read-only health check from the environment where WellSpring runs before marking it live. Do not place secrets in GitHub or chat.
+The current Google OAuth implementation uses a desktop-app flow that opens a browser and listens on a loopback address. That is suitable for a local interactive run, but it is not a working sign-in design for the hosted Streamlit Community Cloud process; the hosted deployment needs a server-compatible OAuth callback or a carefully secured service-account design. The private Streamlit deployment secrets and the user's local `.env`/OAuth token files are not accessible through the GitHub repository connection. Therefore no claim is made that credentials are present there. Complete each provider's read-only health check from the environment where WellSpring runs before marking it live. Do not place secrets in GitHub or chat.
