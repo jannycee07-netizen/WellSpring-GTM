@@ -30,3 +30,16 @@ For prospect intake, use a header row containing `company_name` and `source_url`
 The project connector is intentionally company-only and export-only because the CRM system of record and broader field mappings remain undecided. It searches HubSpot by domain before creating; an existing match is reported and left untouched. A create sends only `name`, `domain`, and optional `website`. It does not sync contacts, qualification decisions, inferred details, or overwrite existing records. Each approved single-company attempt is audited in `wellspring_gtm`. The caller must pass `approved=True`; until the Stage 11 approval queue is built, unattended workflows must not do so.
 
 HubSpot's current guidance recommends scoped Service Keys for new in-account system integrations. Create one only after portal onboarding, grant the minimum company read/write permissions, and place it in the ignored local `.env` as `HUBSPOT_ACCESS_TOKEN`. Never paste the key into chat or commit it. Run `python -m app.integrations.hubspot_status` for a read-only company API check. HubSpot recommends Service Keys for scoped in-account integrations and documents the company API at [Service Keys](https://developers.hubspot.com/changelog/service-keys) and [CRM companies](https://developers.hubspot.com/docs/api-reference/crm-companies-v3/guide).
+
+
+## Connection audit — 28 November 2026
+
+This audit distinguishes ChatGPT account connectors from credentials used by the WellSpring application. A connector being available inside ChatGPT does not connect the Python application.
+
+- **Google Sheets:** the WellSpring adapter and read-only health-check command exist. The repository documentation still records the OAuth client, token, spreadsheet ID, and range as unconfigured. The Google Drive connector (which provides Sheets access inside ChatGPT) is unavailable in this ChatGPT workspace because it is disabled by an administrator. No live Sheets API check has been completed.
+- **HubSpot:** the separate ChatGPT HubSpot connector can read and write COMPANY, CONTACT, and DEAL object types, but the connected portal reports that onboarding is incomplete. The WellSpring application's own `HUBSPOT_ACCESS_TOKEN` remains unverified and its API health check has not been run.
+- **Email:** Gmail is connected to ChatGPT and its account profile can be read. This does not configure WellSpring SMTP. The application email-notification settings are disabled by default; no SMTP connection or delivery test has been verified.
+- **n8n:** the repository contains two inactive workflow exports. No connected n8n instance, imported workflow, credential, or execution has been verified.
+- **TiDB and Ollama:** prior project checks record the database connection and Ollama live chat test as successful. This audit did not repeat those tests.
+
+The private Streamlit deployment secrets and the user's local `.env`/OAuth token files are not accessible through the GitHub repository connection. Therefore no claim is made that credentials are present there. Complete each provider's read-only health check from the environment where WellSpring runs before marking it live. Do not place secrets in GitHub or chat.
