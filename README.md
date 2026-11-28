@@ -19,7 +19,7 @@ From this folder, run `python -m app.main`. It validates basic environment setti
 
 Install project dependencies with `python -m pip install -r requirements.txt`, then run `python -m streamlit run app/dashboard.py`. The local development dashboard binds to `127.0.0.1` and reads only the dedicated `wellspring_gtm` database. The hosted dashboard is the deployed Streamlit Community Cloud app linked above and uses the configured TiDB Cloud database. It shows persisted workflow, company, research, qualification, draft, and approval data. Approval decisions are recorded in the database but do not execute CRM or outreach actions. External integrations are not called just by opening the page.
 
-On Windows, `.\run_dashboard.ps1` is a shortcut for starting the local dashboard. Remote hosting is not configured; see [deployment and access](docs/deployment_and_access.md).
+On Windows, `.\run_dashboard.ps1` is a shortcut for starting the local dashboard. The hosted deployment is live; see [deployment and access](docs/deployment_and_access.md) for current access boundaries.
 
 ## Project map
 
@@ -41,4 +41,4 @@ On Windows, `.\run_dashboard.ps1` is a shortcut for starting the local dashboard
 Ollama configuration uses `OLLAMA_BASE_URL` (local address only), `OLLAMA_MODEL` (a model installed by the owner), and `OLLAMA_TIMEOUT_SECONDS`. The connector does not download models or send data to external services.
 # Monitoring and approvals
 
-The Streamlit command centre is the local monitoring and approval interface. The Stage 11 approval queue and decision trail are implemented, and the Stage 14 dashboard exposes them on the local laptop. Optional SMTP notices are disabled by default. See [the monitoring and approvals guide](docs/monitoring_and_approvals.md).
+The Streamlit command centre is the hosted monitoring and approval interface, with local execution available for development. The Stage 11 approval queue and decision trail are implemented. Optional SMTP notices are disabled by default and are not automatically triggered. See [the monitoring and approvals guide](docs/monitoring_and_approvals.md).
