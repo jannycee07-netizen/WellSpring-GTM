@@ -154,38 +154,31 @@ def main() -> None:
         st.code(f"{type(error).__name__}: {safe_message}")
         st.stop()
 
-    pages = [
-        "Overview",
-        "Companies",
-        "Research & ICP",
-        "Outreach drafts",
-        "Approvals",
-        "Activity log",
-        "Connections",
+    metric_cols = st.columns(6)
+    labels = [
+        ("companies", "Companies"),
+        ("research", "Research notes"),
+        ("reviews", "ICP reviews"),
+        ("drafts", "Unsent drafts"),
+        ("pending_approvals", "Waiting approvals"),
+        ("workflows", "Workflow runs"),
     ]
-    st.markdown("### Navigate WellSpring")
-    page = st.radio(
-        "MAIN MENU",
-        pages,
-        horizontal=True,
-        label_visibility="collapsed",
-        key="wellspring_main_navigation",
-    )
+    for col, (key, label) in zip(metric_cols, labels):
+        col.metric(label, counts[key])
 
-    if page == "Overview":
-        st.markdown("#### Live workspace summary")
-        metric_labels = [
-            ("companies", "Companies"),
-            ("research", "Research notes"),
-            ("reviews", "ICP reviews"),
-            ("drafts", "Unsent drafts"),
-            ("pending_approvals", "Waiting approvals"),
-            ("workflows", "Workflow runs"),
-        ]
-        for start in (0, 3):
-            metric_cols = st.columns(3)
-            for col, (key, label) in zip(metric_cols, metric_labels[start:start + 3]):
-                col.metric(label, counts[key])
+    page = st.sidebar.radio(
+        "MAIN MENU",
+        [
+            "Overview",
+            "Companies",
+            "Research & ICP",
+            "Outreach drafts",
+            "Approvals",
+            "Activity log",
+            "Connections",
+        ],
+        label_visibility="visible",
+    )
 
     st.divider()
     st.subheader(page)
@@ -208,8 +201,58 @@ def main() -> None:
         display_frame(recent_companies(settings, 10))
 
     elif page == "Companies":
-        st.caption("Browse the organisations WellSpring has collected.")
-        display_frame(recent_companies(settings, 100))
+        st.caption("Select a company row to open its full record.")
+        company_rows = recent_companies(settings, 100)
+        if not company_rows:
+            st.info("No companies have been added yet.")
+        else:
+            company_table = st.dataframe(
+                company_rows,
+                use_container_width=True,
+                hide_index=True,
+                on_select="rerun",
+                selection_mode="single-row",
+                key="wellspring_company_table",
+                column_config={
+                    "id": st.column_config.NumberColumn("ID", width="small"),
+                    "company_name": st.column_config.TextColumn("Company"),
+                    "domain": st.column_config.TextColumn("Website domain"),
+                    "source_url": st.column_config.LinkColumn("Source", display_text="Open source"),
+                },
+            )
+            selected_rows = company_table.selection.rows
+            if selected_rows:
+                selected_company_id = int(company_rows[selected_rows[0]]["id"])
+                from app.repositories.company_repository import CompanyRepository
+
+                company = CompanyRepository(settings).get_by_id(selected_company_id)
+                if company:
+                    st.divider()
+                    st.subheader(company["company_name"])
+                    detail_left, detail_right = st.columns(2)
+                    with detail_left:
+                        st.write("**Website/domain**")
+                        st.write(company.get("website_url") or company.get("domain") or "Not recorded")
+                        st.write("**Industry**")
+                        st.write(company.get("industry") or "Not recorded")
+                        st.write("**Employee count**")
+                        st.write(company.get("employee_count") or "Not recorded")
+                    with detail_right:
+                        st.write("**Country**")
+                        st.write(company.get("country_code") or "Not recorded")
+                        st.write("**Research source**")
+                        source_url = company.get("source_url")
+                        if source_url:
+                            st.markdown(f"[Open source]({source_url})")
+                        else:
+                            st.write("Not recorded")
+                        st.write("**Created**")
+                        st.write(str(company.get("created_at") or "Not recorded"))
+                    st.caption(f"Company record ID: {company['id']}")
+                else:
+                    st.warning("That company record could not be found. Refresh the page and try again.")
+            else:
+                st.info("Click a company row above to inspect its details.")
 
     elif page == "Research & ICP":
         research_col, review_col = st.columns([1.2, 1])
