@@ -154,31 +154,38 @@ def main() -> None:
         st.code(f"{type(error).__name__}: {safe_message}")
         st.stop()
 
-    metric_cols = st.columns(6)
-    labels = [
-        ("companies", "Companies"),
-        ("research", "Research notes"),
-        ("reviews", "ICP reviews"),
-        ("drafts", "Unsent drafts"),
-        ("pending_approvals", "Waiting approvals"),
-        ("workflows", "Workflow runs"),
+    pages = [
+        "Overview",
+        "Companies",
+        "Research & ICP",
+        "Outreach drafts",
+        "Approvals",
+        "Activity log",
+        "Connections",
     ]
-    for col, (key, label) in zip(metric_cols, labels):
-        col.metric(label, counts[key])
-
-    page = st.sidebar.radio(
+    st.markdown("### Navigate WellSpring")
+    page = st.radio(
         "MAIN MENU",
-        [
-            "Overview",
-            "Companies",
-            "Research & ICP",
-            "Outreach drafts",
-            "Approvals",
-            "Activity log",
-            "Connections",
-        ],
-        label_visibility="visible",
+        pages,
+        horizontal=True,
+        label_visibility="collapsed",
+        key="wellspring_main_navigation",
     )
+
+    if page == "Overview":
+        st.markdown("#### Live workspace summary")
+        metric_labels = [
+            ("companies", "Companies"),
+            ("research", "Research notes"),
+            ("reviews", "ICP reviews"),
+            ("drafts", "Unsent drafts"),
+            ("pending_approvals", "Waiting approvals"),
+            ("workflows", "Workflow runs"),
+        ]
+        for start in (0, 3):
+            metric_cols = st.columns(3)
+            for col, (key, label) in zip(metric_cols, metric_labels[start:start + 3]):
+                col.metric(label, counts[key])
 
     st.divider()
     st.subheader(page)
